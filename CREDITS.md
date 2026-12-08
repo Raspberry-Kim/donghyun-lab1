@@ -49,6 +49,7 @@ FlyWire 공식 지침은 공개 데이터의 라이선스를 **Creative Commons 
 - **Shiu 모델 코드:** MIT, Copyright (c) 2023 Philip Shiu and Nico Spiller. 원문은 `SHIU-MIT.txt`에 있다.
 - **동현랭 실행기:** MIT. 원 라이선스는 `DONGHYUN-MIT.txt`에 있다.
 - **글꼴:** Black Han Sans, Nanum Gothic Coding, Pretendard. 각 SIL OFL 전문을 웹판과 단일 HTML에 함께 넣었다.
+- **띠의 ‘맅’ 글자:** 검은고딕에 없는 글자라, 같은 글꼴의 ㄹ·ㅣ·ㅌ 윤곽을 모아 만든 한 글자짜리 글꼴을 [동현맅](https://github.com/Raspberry-Kim/donghyun-lab25)에서 가져와 CSS에 담았다(Donghyun Rit Display, SIL Open Font License 1.1).
 - **문서 변환 도구:** Marked 15.0.12. 빌드할 때만 쓰고, 앱을 실행할 때 외부 라이브러리를 불러오지는 않는다. MIT 및 관련 원 고지는 `MARKED-MIT.txt`에 있다.
 - **데이터가 들어 있는 HTML:** 안에 MIT 코드가 들어 있다고 해서 파일 전체를 제한 없는 MIT로 다시 배포하면 안 된다. 원자료마다 다른 표기도 위에 적은 대로 함께 남겨 주어야 한다.
 
